@@ -1,8 +1,8 @@
 # app-dev
 My first repository
 
-#My Favorite series: Breaking Bad
-## Reason the I love
+#My Favorite series: *Breaking Bad*
+## Reason that i LOVE Breaking Bad
 -The thrill of the movie
 -Plot twist and crucial action
 -Good drama and Narcotics
